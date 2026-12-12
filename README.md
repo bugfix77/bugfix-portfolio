@@ -2,7 +2,7 @@
 
 Runnable portfolio samples by 77 Studio. Every sample ships with tests and a plain-language explanation, so you can verify the work yourself: **Fixed · Tested · Explained.**
 
-> **Status:** The sample code is being prepared and will be pushed to this repository soon. This README describes what each sample covers and how to run it once published.
+> **Status:** All four samples are live in this repository. Clone it and run any sample directly — see "How to run" below.
 
 ## Samples
 
@@ -46,6 +46,9 @@ python demo_maintenance_report.py
 Requirements: Python 3.10 or newer. Samples use only the standard library unless the sample itself notes otherwise.
 
 ```bash
+git clone https://github.com/bugfix77/bugfix-portfolio.git
+cd bugfix-portfolio
+
 # Run any sample directly
 python demo_cart.py
 python demo_data_clean.py
