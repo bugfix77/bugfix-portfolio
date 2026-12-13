@@ -67,7 +67,7 @@ Each sample is self-contained: it prints what it does, runs its checks, and exit
 
 ## 接单入口
 - Fiverr：@nanteerwang（卖家身份验证进行中，验证通过即发布Gig）
-- Contra：主页与3个服务已上线，可收询价（公开链接确认后补在此处）
+- Contra：https://contra.com/seven_alex_y0hbvqcw（主页与3个服务已上线，可收询价）
 
 ## What a delivery looks like
 
