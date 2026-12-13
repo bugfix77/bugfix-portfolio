@@ -36,7 +36,7 @@ python demo_weekly_sales.py
 ```
 
 ### 4. `demo_maintenance_report.py` — Monthly maintenance report
-Generates a monthly project health-check report: dependency and file checks, recent changes, and a short plain-language summary a non-technical owner can act on.
+Generates a monthly project health-check report: dependency and file checks, recent changes, and a short list of small fixes worth doing next.
 
 Run it:
 ```bash
@@ -44,11 +44,13 @@ python demo_maintenance_report.py
 ```
 
 ## How to run
+
 Requirements: Python 3.10 or newer. Samples use only the standard library unless the sample itself notes otherwise.
 
 ```bash
 git clone https://github.com/bugfix77/bugfix-portfolio.git
 cd bugfix-portfolio
+
 # Run any sample directly
 python demo_cart.py
 python demo_data_clean.py
@@ -68,9 +70,11 @@ Each sample is self-contained: it prints what it does, runs its checks, and exit
 - Contra：主页与3个服务已上线，可收询价（公开链接确认后补在此处）
 
 ## What a delivery looks like
-1. A runnable fix or script, not a screenshot of one.
-2. The test that reproduced the bug, kept in the repo so it cannot silently come back.
-3. A short root-cause note in plain language: what was wrong, what changed, how to verify it.
+
+Fixed price agreed up front. Delivery includes the code, the test that caught the bug, and a root-cause note in plain language. No homework, no cheating tools, no unauthorized scraping.
 
 ## Contact
-Message us through the platform where you found this portfolio, with a one-paragraph description of the bug or task. We reply with a fixed price and timeline before any work starts.
+
+Find 77 Studio on Fiverr: Coming soon
+
+Until the Fiverr link is live, please contact us via the platform where you found us.
