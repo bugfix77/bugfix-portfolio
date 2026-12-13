@@ -4,6 +4,8 @@ Runnable portfolio samples by 77 Studio. Every sample ships with tests and a pla
 
 > **Status:** All four samples are live in this repository. Clone it and run any sample directly — see "How to run" below.
 
+See also our Free Tools Library (30 tools): https://github.com/bugfix77/free-tools
+
 ## Samples
 
 ### 1. `demo_cart.py` — E-commerce cart bug fix
